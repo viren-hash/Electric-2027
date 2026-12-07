@@ -42,7 +42,7 @@ export default function TeamPage() {
         <section className="bg-white px-5 py-12 md:px-10 md:py-16">
           <div className="mx-auto max-w-7xl">
             <article className="grid gap-6 border-b border-slate-400/80 pb-10 md:grid-cols-[180px_1fr] md:gap-8 md:pb-12">
-              <div className="flex min-h-48 items-center justify-center rounded-md bg-[#e8eddf] text-5xl font-light tracking-tight text-[#171727]" aria-hidden="true">AA</div>
+              <img src="/images/anil-ambekar.png" alt="Anil Ambekar, Founder and Director of Omkar Electricals" className="h-auto w-full max-w-[180px] rounded-md bg-[#e8eddf] object-contain" />
               <div>
                 <h2 className="section-title-green text-[29px] !font-semibold">Anil Ambekar</h2>
                 <p className="mt-2 text-lg font-semibold text-slate-800">Founder and Director</p>
