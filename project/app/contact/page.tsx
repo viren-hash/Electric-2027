@@ -45,14 +45,33 @@ export default function Contact() {
                 <p>Janwadkar Complex, lower ground LG-2, beside Panchaganga Hospital, 2116 D ward, Shukrawar Peth, Kolhapur (416002), Maharashtra</p>
                 <a className="text-[#6f9f37] underline underline-offset-4" href="tel:+917721027474">+91 77210 27474</a>
               </div>
+
+              <div className="mt-10">
+                <h2 className="section-title-green text-2xl !font-medium md:text-3xl">Contact us online</h2>
+                <div className="mt-8 flex flex-col items-start gap-4">
+                  <a href="https://wa.me/919209254245" className="rounded-md bg-[#171727] px-7 py-4 font-medium text-white transition hover:bg-[#2a2a3c]">WhatsApp our team</a>
+                  <a href="tel:+917721027474" className="rounded-md bg-[#171727] px-7 py-4 font-medium text-white transition hover:bg-[#2a2a3c]">Call or enquire</a>
+                </div>
+              </div>
             </div>
 
-            <div>
-              <h2 className="section-title-green text-2xl !font-medium md:text-3xl">Contact us online</h2>
-              <div className="mt-8 flex flex-col items-start gap-4">
-                <a href="https://wa.me/919209254245" className="rounded-md bg-[#171727] px-7 py-4 font-medium text-white transition hover:bg-[#2a2a3c]">WhatsApp our team</a>
-                <a href="tel:+917721027474" className="rounded-md bg-[#171727] px-7 py-4 font-medium text-white transition hover:bg-[#2a2a3c]">Call or enquire</a>
-              </div>
+            <div className="flex flex-col gap-4">
+              <h2 className="sr-only">Omkar Electricals head office location</h2>
+              <iframe
+                title="Omkar Electricals head office location on Google Maps"
+                src={'https://www.google.com/maps?q=16.700419,74.2185027&output=embed'}
+                className="min-h-[360px] w-full flex-1 rounded-md border border-slate-200 md:min-h-[480px]"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+              <a
+                href="https://maps.app.goo.gl/aLgYhuJoLTwT2mCA7"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="self-start text-[#6f9f37] underline underline-offset-4"
+              >
+                Open in Google Maps
+              </a>
             </div>
           </div>
         </section>
