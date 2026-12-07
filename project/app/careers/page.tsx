@@ -189,7 +189,12 @@ export default function CareersPage() {
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {applicantCategories.map((category) => (
                 <article key={category.title} className="corporate-card p-6">
-                  <h3 className="section-title-green text-lg !font-semibold leading-6">{category.title}</h3>
+                  <h3
+                    className="section-title-green text-lg !font-semibold leading-6"
+                    style={{ color: 'lab(7.78673 1.82345 -15.0537)' }}
+                  >
+                    {category.title}
+                  </h3>
                   <p className="mt-3 text-base leading-6 text-slate-600">{category.description}</p>
                 </article>
               ))}
