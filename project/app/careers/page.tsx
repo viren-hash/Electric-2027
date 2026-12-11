@@ -155,7 +155,7 @@ export default function CareersPage() {
               Join Omkar Electricals Co. and become part of a team that&apos;s revolutionizing the electrical industry with innovation, safety, and excellence.
             </p>
             <Link href="#positions" className="corporate-button corporate-button-green mt-6 inline-flex !text-base !font-normal !normal-case">
-              Explore Positions
+              Explore positions
             </Link>
           </div>
         </section>
@@ -263,7 +263,7 @@ export default function CareersPage() {
                 ))}
               </ul>
               <Link href="#positions" className="corporate-button corporate-button-green mt-8 inline-flex !text-base !font-medium !normal-case">
-                Apply for Apprenticeship
+                Apply for apprenticeship
               </Link>
             </div>
           </div>
@@ -304,7 +304,7 @@ export default function CareersPage() {
               </p>
             </div>
             <Link href="#positions" className="corporate-button corporate-button-green w-fit !text-base !font-medium !normal-case">
-              Browse Open Positions
+              Browse open positions
             </Link>
           </div>
         </section>

@@ -20,7 +20,7 @@ export default function AdditionalServices() {
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">Omkar Electricals · Maharashtra</p>
             <h1 className="max-w-4xl text-3xl font-semibold leading-tight md:text-5xl">Specialist electrical services</h1>
             <p className="mt-4 max-w-3xl text-base leading-7 text-white/90 md:text-lg">Specialist safety, network and power-distribution services for residential, commercial and industrial projects.</p>
-            <Link href="/contact" className="service-green-button mt-6 !text-base !font-medium !capitalize">Get in touch</Link>
+            <Link href="/contact" className="service-green-button mt-6 !text-base !font-medium">Get in touch</Link>
           </div>
         </section>
 

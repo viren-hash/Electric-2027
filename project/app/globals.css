@@ -238,7 +238,7 @@ body {
   box-shadow: rgba(60, 64, 67, 0.3) 0 1px 3px 0, rgba(60, 64, 67, 0.15) 0 4px 8px 3px;
   font-size: 1rem;
   font-weight: 700;
-  text-transform: uppercase;
+  text-transform: none;
   transition: background-color 180ms ease, transform 180ms ease;
 }
 
@@ -377,10 +377,10 @@ main > section.max-w-7xl {
   justify-content: center;
   border-radius: 4px;
   padding: 0.8rem 1.35rem;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: 1rem;
+  font-weight: 500;
   text-align: center;
-  text-transform: uppercase;
+  text-transform: none;
   transition: background-color 180ms ease, transform 180ms ease;
 }
 
