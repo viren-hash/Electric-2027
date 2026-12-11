@@ -21,7 +21,7 @@ export default function Services() {
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-white/80">Omkar Electricals · Maharashtra</p>
             <h1 className="max-w-4xl text-3xl font-medium leading-tight md:text-[44px]">Electrical services built around your needs</h1>
             <p className="mt-4 max-w-3xl text-left text-base leading-7 text-white/90 md:text-lg">Reliable electrical contracting for homes, businesses, industrial facilities and infrastructure projects.</p>
-            <Link href="/contact" className="service-green-button mt-6 !text-base !font-medium !capitalize">Get in touch</Link>
+            <Link href="/contact" className="service-green-button mt-6 !text-base !font-medium">Get in touch</Link>
           </div>
         </section>
 
@@ -50,7 +50,7 @@ export default function Services() {
               <h2 className="text-2xl font-semibold md:text-3xl">Ready to discuss your project?</h2>
               <p className="mt-3 max-w-3xl text-white/85">Get practical advice and a tailored quote from our electrical team.</p>
             </div>
-            <Link href="/contact" className="service-green-button w-fit !text-base !font-medium !capitalize">Request a quote</Link>
+            <Link href="/contact" className="service-green-button w-fit !text-base !font-medium">Request a quote</Link>
           </div>
         </section>
       </main>

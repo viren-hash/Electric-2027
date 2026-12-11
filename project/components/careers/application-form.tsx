@@ -126,7 +126,7 @@ export function ApplicationForm() {
         type="submit"
         className="w-full bg-blue-500 text-white px-6 py-3 rounded-[24px] text-base font-medium hover:bg-blue-600 transition font-inter"
       >
-        Submit Application
+        Submit application
       </button>
     </form>
   )
