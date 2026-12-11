@@ -42,7 +42,6 @@ export default function Contact() {
               <div className="mt-8 border-l-2 border-[#8bc34a] pl-4 text-sm leading-6 text-slate-600">
                 <p className="font-bold text-slate-800">Head office</p>
                 <p>Janwadkar Complex, lower ground LG-2, beside Panchaganga Hospital, 2116 D ward, Shukrawar Peth, Kolhapur (416002), Maharashtra</p>
-                <a className="text-[#6f9f37] underline underline-offset-4" href="tel:+917721027474">+91 77210 27474</a>
               </div>
 
               <div className="mt-10">
