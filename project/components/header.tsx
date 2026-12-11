@@ -114,7 +114,7 @@ export function Header() {
                   <div key={link.href}>
                     <button
                       type="button"
-                      className="mobile-nav-link flex w-full items-center justify-between text-left"
+                      className="mobile-nav-link flex w-full items-center justify-between text-left !text-base"
                       aria-expanded={isMobileAboutOpen}
                       aria-controls="mobile-about-menu"
                       onClick={() => setIsMobileAboutOpen((open) => !open)}
@@ -170,7 +170,7 @@ export function Header() {
                 </Link>
               )
             })}
-            <Link href="/contact" className="corporate-button corporate-button-green mt-3 text-center !normal-case !text-sm !font-medium" onClick={() => setIsOpen(false)}>
+            <Link href="/contact" className="corporate-button corporate-button-green mt-3 text-center !normal-case !text-base !font-medium" onClick={() => setIsOpen(false)}>
               Contact Us Today
             </Link>
           </div>
