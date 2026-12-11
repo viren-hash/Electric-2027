@@ -68,7 +68,7 @@ export default function TeamPage() {
               <h2 className="text-3xl font-medium md:text-4xl">Work with our team</h2>
               <p className="mt-3 max-w-2xl text-lg leading-6 text-slate-200">Tell us what you need and we&apos;ll connect you with the right electrical specialist.</p>
             </div>
-            <Link href="/contact" className="corporate-button corporate-button-green w-fit !text-base !font-medium">Get in touch</Link>
+            <Link href="/contact" className="corporate-button corporate-button-green w-fit !text-base !font-medium !capitalize">Get in touch</Link>
           </div>
         </section>
       </main>

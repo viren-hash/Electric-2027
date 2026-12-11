@@ -72,7 +72,7 @@ export default function Home() {
         <section className="bg-[#333741] px-5 py-16 text-white md:px-10 md:py-20">
           <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
             <h2 className="max-w-3xl text-3xl !font-semibold leading-tight md:text-4xl">No job is too big or small when Omkar Electricals comes to call.</h2>
-            <Link href="/contact" className="corporate-button corporate-button-green w-fit !px-[11.6px] !text-base !font-medium text-center !capitalize">Talk to our team</Link>
+            <Link href="/contact" className="corporate-button corporate-button-green w-fit !px-[11.6px] !text-base !font-medium text-center !uppercase">Talk to our team</Link>
           </div>
         </section>
 
