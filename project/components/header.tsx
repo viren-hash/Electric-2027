@@ -89,8 +89,8 @@ export function Header() {
               </Link>
             )
           })}
-          <Link href="/contact" className="corporate-button corporate-button-green !px-[10px] !py-3 !text-base !font-medium !normal-case">
-            Contact us
+          <Link href="/contact" className="contact-fly-button">
+            <span>Contact us</span>
           </Link>
         </div>
 
@@ -170,8 +170,8 @@ export function Header() {
                 </Link>
               )
             })}
-            <Link href="/contact" className="corporate-button corporate-button-green mt-3 text-center !normal-case !text-base !font-medium" onClick={() => setIsOpen(false)}>
-              Contact Us Today
+            <Link href="/contact" className="contact-fly-button mt-3" onClick={() => setIsOpen(false)}>
+              <span>Contact Us Today</span>
             </Link>
           </div>
         </div>

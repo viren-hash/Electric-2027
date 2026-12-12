@@ -340,6 +340,38 @@ button,
   background: var(--corporate-green-dark);
 }
 
+  .contact-fly-button {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    padding: 0.35rem 1.1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--primary-foreground);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-transform: none;
+    overflow: hidden;
+    transition: border-color 200ms ease, transform 200ms ease;
+  }
+
+  .contact-fly-button:hover,
+  .contact-fly-button:focus-visible {
+    border-color: var(--corporate-green);
+    background: transparent;
+  }
+
+  .contact-fly-button:focus-visible {
+    outline: 2px solid var(--corporate-green);
+    outline-offset: 2px;
+  }
+
+  .contact-fly-button:active {
+    transform: scale(0.95);
+  }
+
 .about-fly-button {
     display: inline-flex;
     align-items: center;
@@ -414,7 +446,8 @@ button,
   @media (prefers-reduced-motion: reduce) {
     .about-fly-button,
     .about-fly-button svg,
-    .about-fly-button:hover .about-fly-icon {
+    .about-fly-button:hover .about-fly-icon,
+    .contact-fly-button {
       transition: none;
       animation: none;
     }
