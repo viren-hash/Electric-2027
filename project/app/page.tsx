@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { AboutFlyButton } from '@/components/about-fly-button'
 import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 
@@ -40,7 +41,7 @@ export default function Home() {
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
-              <Link href="/about" className="corporate-button corporate-button-green w-[100px] !font-medium !text-center !text-base !normal-case !px-0">About Us</Link>
+              <AboutFlyButton />
             </div>
           </div>
         </section>
