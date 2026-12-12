@@ -255,6 +255,20 @@ button,
   transform: translateY(-1px);
 }
 
+.about-page .corporate-button {
+  position: relative;
+  padding-left: 3.5rem;
+}
+
+.about-page .corporate-button::before {
+  position: absolute;
+  left: 1.25rem;
+  content: '→';
+  color: currentColor;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
 .corporate-button-green {
   background: var(--corporate-green);
   color: white;
@@ -267,21 +281,29 @@ button,
 .about-fly-button {
     display: inline-flex;
     align-items: center;
-    gap: 0.4em;
-    padding: 0.7em 1.1em 0.7em 0.9em;
+    gap: 0.5rem;
+    padding: 0.35rem 1.1rem 0.35rem 0.35rem;
+    border: 1px solid #e2e8f0;
     border-radius: 999px;
-    background: var(--corporate-green);
-    color: white;
+    background: transparent;
+    color: var(--corporate-navy);
     font-size: 16px;
     font-weight: 500;
     line-height: 1.5;
     text-transform: none;
     overflow: hidden;
-    transition: background-color 200ms ease, transform 200ms ease;
+    transition: border-color 200ms ease, transform 200ms ease;
   }
 
-  .about-fly-button:hover {
-    background: var(--corporate-green-dark);
+  .about-fly-button:hover,
+  .about-fly-button:focus-visible {
+    border-color: var(--corporate-green);
+    background: transparent;
+  }
+
+  .about-fly-button:focus-visible {
+    outline: 2px solid var(--corporate-green);
+    outline-offset: 2px;
   }
 
   .about-fly-button:active {
@@ -289,13 +311,25 @@ button,
   }
 
   .about-fly-icon {
-    display: block;
+    display: flex;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: var(--corporate-green);
+    color: var(--corporate-navy);
   }
 
   .about-fly-button svg {
     display: block;
     transform-origin: center center;
     transition: transform 300ms ease-in-out;
+  }
+
+  .about-fly-button .about-fly-icon svg {
+    color: #fff;
   }
 
   .about-fly-button:hover .about-fly-icon {
