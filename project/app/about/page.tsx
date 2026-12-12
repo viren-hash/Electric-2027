@@ -61,7 +61,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="bg-white px-5 py-12 md:px-10 md:py-16">
+        <section className="px-5 py-12 md:px-10 md:py-16">
           <div className="mx-auto max-w-7xl">
             <h2 className="section-title-green text-2xl !font-semibold md:text-3xl">A trusted electrical partner since 2001</h2>
             <p className="mt-5 max-w-6xl text-justify text-base leading-[1.5] text-slate-600">
@@ -71,7 +71,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="bg-white px-5 pb-12 md:px-10 md:pb-16" aria-label="Our vision and mission">
+        <section className="px-5 pb-12 md:px-10 md:pb-16" aria-label="Our vision and mission">
           <div className="mx-auto grid max-w-7xl md:grid-cols-2">
             <article className="flex flex-col gap-6 border-b border-slate-200 pb-10 md:border-b-0 md:border-r md:pb-0 md:pr-12">
               <h2 className="section-title-green text-left text-2xl !font-semibold md:text-3xl">Our Vision</h2>
@@ -102,7 +102,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="bg-white px-5 pb-12 md:px-10 md:pb-16" aria-labelledby="values-heading">
+        <section className="px-5 pb-12 md:px-10 md:pb-16" aria-labelledby="values-heading">
           <div className="mx-auto grid max-w-7xl gap-8 border-t border-slate-200 pt-12 md:grid-cols-2 md:items-center md:gap-12 md:pt-16">
             <div className="flex items-center justify-center">
               <img
@@ -124,7 +124,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="bg-[#f8f8f8] px-5 py-8 md:px-8 md:py-12">
+        <section className="px-5 py-8 md:px-8 md:py-12">
           <div className="mx-auto grid max-w-7xl grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
             {highlights.map((item) => (
               <article key={item.title} className="corporate-card flex flex-col p-6">
