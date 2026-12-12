@@ -336,9 +336,9 @@ button,
   color: white;
 }
 
-  .corporate-button-green:hover {
-    background: var(--corporate-green-dark);
-  }
+.corporate-button-green:hover {
+  background: var(--corporate-green-dark);
+}
 
   .contact-fly-button {
     display: inline-flex;
@@ -394,7 +394,7 @@ button,
     animation: about-fly 600ms ease-in-out infinite alternate;
   }
 
-  .about-fly-button {
+.about-fly-button {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
