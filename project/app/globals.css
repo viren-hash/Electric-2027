@@ -336,11 +336,65 @@ button,
   color: white;
 }
 
-.corporate-button-green:hover {
-  background: var(--corporate-green-dark);
-}
+  .corporate-button-green:hover {
+    background: var(--corporate-green-dark);
+  }
 
-.about-fly-button {
+  .contact-fly-button {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 1.1rem 0.35rem 0.35rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--corporate-navy);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-transform: none;
+    overflow: hidden;
+    transition: border-color 200ms ease, transform 200ms ease;
+  }
+
+  .contact-fly-button:hover,
+  .contact-fly-button:focus-visible {
+    border-color: var(--corporate-green);
+    background: var(--card);
+  }
+
+  .contact-fly-button:focus-visible {
+    outline: 2px solid var(--corporate-green);
+    outline-offset: 2px;
+  }
+
+  .contact-fly-button:active {
+    transform: scale(0.95);
+  }
+
+  .contact-fly-icon {
+    display: flex;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: var(--corporate-green);
+    color: var(--primary-foreground);
+  }
+
+  .contact-fly-icon svg {
+    display: block;
+  }
+
+  .contact-fly-button:hover .contact-fly-icon,
+  .contact-fly-button:focus-visible .contact-fly-icon {
+    animation: about-fly 600ms ease-in-out infinite alternate;
+  }
+
+  .about-fly-button {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
@@ -414,7 +468,11 @@ button,
   @media (prefers-reduced-motion: reduce) {
     .about-fly-button,
     .about-fly-button svg,
-    .about-fly-button:hover .about-fly-icon {
+    .about-fly-button:hover .about-fly-icon,
+    .contact-fly-button,
+    .contact-fly-button .contact-fly-icon,
+    .contact-fly-button:hover .contact-fly-icon,
+    .contact-fly-button:focus-visible .contact-fly-icon {
       transition: none;
       animation: none;
     }
