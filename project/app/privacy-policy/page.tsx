@@ -3,6 +3,7 @@ import { Footer } from '@/components/footer'
 import { PolicyHero } from '@/components/privacy-policy/policy-hero'
 import { PolicySection } from '@/components/privacy-policy/policy-section'
 import { policyIntro, policyLastUpdated, policySections } from '@/components/privacy-policy/policy-content'
+import { GoBackButton } from '@/components/privacy-policy/go-back-button'
 
 export const metadata = {
   title: 'Privacy Policy | Omkar Electricals',
@@ -41,6 +42,10 @@ export default function PrivacyPolicyPage() {
             <p className="mt-12 border-t border-slate-200 pt-6 text-sm text-slate-600">
               <strong className="font-semibold text-[#171727]">Last Updated:</strong> {policyLastUpdated}
             </p>
+
+            <div className="mt-10">
+              <GoBackButton />
+            </div>
           </div>
         </section>
       </main>

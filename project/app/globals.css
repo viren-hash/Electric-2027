@@ -329,6 +329,70 @@ button,
   color: white;
 }
 
+.go-back-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 11rem;
+  height: 3rem;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #171727;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.3s ease;
+}
+
+.go-back-button:hover {
+  border-color: #8bc34a;
+}
+
+.go-back-button:focus-visible {
+  outline: 2px solid #8bc34a;
+  outline-offset: 2px;
+}
+
+.go-back-button-icon {
+  position: absolute;
+  top: 50%;
+  left: 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 9999px;
+  background: #8bc34a;
+  transform: translateY(-50%);
+  transition: width 0.5s ease;
+}
+
+.go-back-button:hover .go-back-button-icon {
+  width: calc(100% - 0.75rem);
+}
+
+.go-back-button-label {
+  position: relative;
+  z-index: 10;
+  padding-left: 3rem;
+  transition: opacity 0.5s ease;
+}
+
+.go-back-button:hover .go-back-button-label {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .go-back-button,
+  .go-back-button-icon,
+  .go-back-button-label {
+    transition: none;
+  }
+}
+
 main > section:has(> .max-w-7xl) {
   padding-inline: 0;
 }
