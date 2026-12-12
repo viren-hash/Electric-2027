@@ -157,15 +157,13 @@ export function HeroSlider() {
               <div className="flex flex-col sm:flex-row gap-4 pt-6 justify-center">
                 <Link
                   href="/contact"
-                  className="inline-block hover:bg-blue-700 text-white px-8 py-3 rounded-full transition-all duration-300 transform hover:scale-105 text-center text-base"
-                  style={{ fontWeight: 500, backgroundColor: 'rgb(18, 79, 198)' }}
+                  className="hero-cta-button inline-flex items-center justify-center px-8 py-3 text-center text-base font-medium"
                 >
                   Get a Quote
                 </Link>
                 <Link
                   href="/services"
-                  className="inline-block bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full transition-all duration-300 transform hover:scale-105 text-center text-base"
-                  style={{ fontWeight: 500 }}
+                  className="hero-cta-button inline-flex items-center justify-center px-8 py-3 text-center text-base font-medium"
                 >
                   Explore Services
                 </Link>
