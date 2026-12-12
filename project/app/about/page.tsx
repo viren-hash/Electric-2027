@@ -50,7 +50,7 @@ export default function About() {
   return (
     <>
       <Header />
-      <main>
+      <main className="about-page">
         <section className="hero-image-waiting">
           <div className="mx-auto flex max-w-7xl flex-col items-start px-5 py-16 text-white md:px-12 md:py-20">
             <h1 className="max-w-3xl text-4xl !font-medium leading-tight capitalize md:text-[44px]">What we are</h1>
