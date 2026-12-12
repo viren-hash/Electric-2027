@@ -233,11 +233,11 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 3rem;
-  border-radius: 24px;
+  border-radius: 999px;
   padding: 0.5rem 1.5rem;
   box-shadow: rgba(60, 64, 67, 0.3) 0 1px 3px 0, rgba(60, 64, 67, 0.15) 0 4px 8px 3px;
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 500;
   text-transform: none;
   transition: background-color 180ms ease, transform 180ms ease;
 }
@@ -264,7 +264,67 @@ button,
   background: var(--corporate-green-dark);
 }
 
-.corporate-footer {
+.about-fly-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.7em 1.1em 0.7em 0.9em;
+    border-radius: 999px;
+    background: var(--corporate-green);
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-transform: none;
+    overflow: hidden;
+    transition: background-color 200ms ease, transform 200ms ease;
+  }
+
+  .about-fly-button:hover {
+    background: var(--corporate-green-dark);
+  }
+
+  .about-fly-button:active {
+    transform: scale(0.95);
+  }
+
+  .about-fly-icon {
+    display: block;
+  }
+
+  .about-fly-button svg {
+    display: block;
+    transform-origin: center center;
+    transition: transform 300ms ease-in-out;
+  }
+
+  .about-fly-button:hover .about-fly-icon {
+    animation: about-fly 600ms ease-in-out infinite alternate;
+  }
+
+  .about-fly-button:hover svg {
+    transform: rotate(45deg) scale(1.1);
+  }
+
+  @keyframes about-fly {
+    from {
+      transform: translateY(0.1em);
+    }
+    to {
+      transform: translateY(-0.1em);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .about-fly-button,
+    .about-fly-button svg,
+    .about-fly-button:hover .about-fly-icon {
+      transition: none;
+      animation: none;
+    }
+  }
+
+  .corporate-footer {
   background: var(--corporate-navy);
   color: white;
 }
@@ -375,7 +435,7 @@ main > section.max-w-7xl {
   min-height: 48px;
   align-items: center;
   justify-content: center;
-  border-radius: 4px;
+  border-radius: 999px;
   padding: 0.8rem 1.35rem;
   font-size: 1rem;
   font-weight: 500;

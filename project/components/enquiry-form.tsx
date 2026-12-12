@@ -134,7 +134,7 @@ export function EnquiryForm() {
       <div className="mt-8 flex justify-start md:justify-end">
         <button
           type="submit"
-          className="inline-flex min-h-12 items-center justify-center rounded-[24px] bg-[#171727] px-8 py-4 text-base font-medium text-white transition hover:bg-[#2a2a3c] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#8bc34a]/40"
+          className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#171727] px-8 py-4 text-base font-medium text-white transition hover:bg-[#2a2a3c] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#8bc34a]/40"
         >
           Submit enquiry
         </button>

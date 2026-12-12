@@ -109,7 +109,7 @@ export function SharedServiceSections({ showAdditionalServices = false }: Shared
           </p>
           <a
             href="/contact"
-            className="inline-block text-accent-foreground px-8 py-3 rounded font-medium hover:opacity-90 transition font-inter"
+            className="inline-block text-accent-foreground px-8 py-3 rounded-full font-medium hover:opacity-90 transition font-inter"
             style={{ backgroundColor: 'rgb(18, 79, 198)' }}
           >
             Contact
