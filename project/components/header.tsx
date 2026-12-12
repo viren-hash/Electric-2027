@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import Link from 'next/link'
-import { ChevronDown, Menu, PhoneCall, X } from 'lucide-react'
+import { ChevronDown, Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { NavDropdown, type NavDropdownItem } from '@/components/nav-dropdown'
 import { servicesData } from '@/lib/services-data'
@@ -90,9 +90,6 @@ export function Header() {
             )
           })}
           <Link href="/contact" className="contact-fly-button">
-            <span className="contact-fly-icon" aria-hidden="true">
-              <PhoneCall size={19} strokeWidth={2.2} />
-            </span>
             <span>Contact us</span>
           </Link>
         </div>
@@ -174,9 +171,6 @@ export function Header() {
               )
             })}
             <Link href="/contact" className="contact-fly-button mt-3" onClick={() => setIsOpen(false)}>
-              <span className="contact-fly-icon" aria-hidden="true">
-                <PhoneCall size={19} strokeWidth={2.2} />
-              </span>
               <span>Contact Us Today</span>
             </Link>
           </div>

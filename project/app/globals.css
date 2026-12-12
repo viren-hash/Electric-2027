@@ -344,12 +344,11 @@ button,
     display: inline-flex;
     width: fit-content;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.35rem 1.1rem 0.35rem 0.35rem;
+    padding: 0.35rem 1.1rem;
     border: 1px solid #e2e8f0;
     border-radius: 999px;
-    background: var(--card);
-    color: var(--corporate-navy);
+    background: transparent;
+    color: var(--primary-foreground);
     font-size: 16px;
     font-weight: 500;
     line-height: 1.5;
@@ -361,7 +360,7 @@ button,
   .contact-fly-button:hover,
   .contact-fly-button:focus-visible {
     border-color: var(--corporate-green);
-    background: var(--card);
+    background: transparent;
   }
 
   .contact-fly-button:focus-visible {
@@ -371,27 +370,6 @@ button,
 
   .contact-fly-button:active {
     transform: scale(0.95);
-  }
-
-  .contact-fly-icon {
-    display: flex;
-    width: 2.25rem;
-    height: 2.25rem;
-    flex-shrink: 0;
-    align-items: center;
-    justify-content: center;
-    border-radius: 999px;
-    background: var(--corporate-green);
-    color: var(--primary-foreground);
-  }
-
-  .contact-fly-icon svg {
-    display: block;
-  }
-
-  .contact-fly-button:hover .contact-fly-icon,
-  .contact-fly-button:focus-visible .contact-fly-icon {
-    animation: about-fly 600ms ease-in-out infinite alternate;
   }
 
 .about-fly-button {
@@ -469,10 +447,7 @@ button,
     .about-fly-button,
     .about-fly-button svg,
     .about-fly-button:hover .about-fly-icon,
-    .contact-fly-button,
-    .contact-fly-button .contact-fly-icon,
-    .contact-fly-button:hover .contact-fly-icon,
-    .contact-fly-button:focus-visible .contact-fly-icon {
+    .contact-fly-button {
       transition: none;
       animation: none;
     }
