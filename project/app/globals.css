@@ -353,7 +353,7 @@ main > section.max-w-7xl {
 }
 
 .footer-bottom-link {
-  color: rgb(255, 255, 255);
+  color: oklab(0.999994 0.0000455678 0.0000200868 / 0.85);
 }
 
 .hero-image-waiting {

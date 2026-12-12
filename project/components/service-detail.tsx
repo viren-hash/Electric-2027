@@ -122,7 +122,7 @@ export function ServiceDetail({
         <div className="mx-auto max-w-7xl">
           <h2 className="text-2xl font-semibold md:text-3xl">Looking for a trusted electrical contractor?</h2>
           <p className="mt-4 max-w-4xl leading-7 text-white/85">Talk with Omkar Electricals about {title.toLowerCase()} for your home, business or project. We will help you plan the right next step.</p>
-          <Link href="/contact" className="service-green-button mt-6">Request a quote</Link>
+          <Link href="/contact" className="service-green-button mt-6">Request a Quote</Link>
         </div>
       </section>
     </>

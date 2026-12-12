@@ -50,7 +50,7 @@ export default function Services() {
               <h2 className="text-2xl font-semibold md:text-3xl">Ready to discuss your project?</h2>
               <p className="mt-3 max-w-3xl text-white/85">Get practical advice and a tailored quote from our electrical team.</p>
             </div>
-            <Link href="/contact" className="service-green-button w-fit !text-base !font-medium">Request a quote</Link>
+            <Link href="/contact" className="service-green-button w-fit !text-base !font-medium">Request a Quote</Link>
           </div>
         </section>
       </main>
