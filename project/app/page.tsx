@@ -43,10 +43,23 @@ export default function Home() {
             <div className="flex flex-wrap gap-4">
               <AboutFlyButton />
             </div>
+            <a
+              className="home-scroll-cue"
+              href="#trusted-team"
+              aria-label="Scroll down to A trusted local electrical team"
+            >
+              <span className="home-scroll-cue__box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                  <path d="M0 0h24v24H0z" fill="none" />
+                  <path d="M11.9997 13.1716 7.05 8.22186 5.63574 9.63607 11.9997 16l6.364-6.36393-1.4142-1.41421-4.9498 4.94974Z" fill="currentColor" />
+                </svg>
+              </span>
+              <span className="home-scroll-cue__text">Scroll</span>
+            </a>
           </div>
         </section>
 
-        <section className="bg-white px-5 pt-[70px] pb-16 md:px-10 md:pb-[100px]">
+        <section id="trusted-team" className="bg-white px-5 pt-[70px] pb-16 md:px-10 md:pb-[100px]">
           <div className="mx-auto max-w-7xl">
             <h2 className="section-title-green text-2xl !font-semibold md:!text-4xl">A trusted local electrical team</h2>
             <p className="mt-5 max-w-5xl text-justify text-[15px] leading-[1.5] text-slate-600 md:text-base">
