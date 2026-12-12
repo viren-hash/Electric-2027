@@ -328,6 +328,10 @@ button,
     transition: transform 300ms ease-in-out;
   }
 
+  .about-fly-button .about-fly-icon svg {
+    color: #fff;
+  }
+
   .about-fly-button:hover .about-fly-icon {
     animation: about-fly 600ms ease-in-out infinite alternate;
   }
