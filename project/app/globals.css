@@ -255,6 +255,20 @@ button,
   transform: translateY(-1px);
 }
 
+.about-page .corporate-button {
+  position: relative;
+  padding-left: 3.5rem;
+}
+
+.about-page .corporate-button::before {
+  position: absolute;
+  left: 1.25rem;
+  content: '→';
+  color: currentColor;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
 .corporate-button-green {
   background: var(--corporate-green);
   color: white;
